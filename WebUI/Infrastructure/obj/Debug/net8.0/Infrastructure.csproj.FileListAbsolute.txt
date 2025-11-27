@@ -1,0 +1,17 @@
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Application.dll
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Application.pdb
+D:\Test\WebUI\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\Test\WebUI\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

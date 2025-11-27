@@ -1,0 +1,11 @@
+D:\Test\WebUI\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Test\WebUI\Domain\bin\Debug\net8.0\Domain.dll
+D:\Test\WebUI\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.dll
+D:\Test\WebUI\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Test\WebUI\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Test\WebUI\Domain\obj\Debug\net8.0\ref\Domain.dll
